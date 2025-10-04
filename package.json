@@ -36,10 +36,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/molana/molana-otp.git"
+    "url": "https://github.com/MolanaAA/Molana-OTP.git"
   },
   "bugs": {
-    "url": "https://github.com/molana/molana-otp/issues"
+    "url": "https://github.com/MolanaAA/Molana-OTP/issues"
   },
-  "homepage": "https://github.com/molana/molana-otp#readme"
+  "homepage": "https://github.com/MolanaAA/Molana-OTP#readme"
 }
