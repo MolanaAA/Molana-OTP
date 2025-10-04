@@ -1,0 +1,45 @@
+{
+  "name": "molana-otp",
+  "version": "1.0.0",
+  "description": "A secure OTP (One-Time Password) generator with JWT-like expiry functionality",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "prepublishOnly": "npm run build",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "otp",
+    "one-time-password",
+    "jwt",
+    "security",
+    "authentication",
+    "verification",
+    "expiry"
+  ],
+  "author": "Molana OTP Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/molana/molana-otp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/molana/molana-otp/issues"
+  },
+  "homepage": "https://github.com/molana/molana-otp#readme"
+}
